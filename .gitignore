@@ -1,0 +1,18 @@
+# Datos del reto: NO se suben (las bases prohíben redistribuirlos)
+/data/*
+!/data/README.md
+/plataforma/datos.js
+
+# Salidas que generan los scripts
+/experimentos/
+/envios/
+/gpu/
+catboost_info/
+*.npz
+*.parquet
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

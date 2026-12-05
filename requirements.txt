@@ -1,0 +1,22 @@
+# Python 3.13 (probado en Windows 11, 16 hilos, 31 GB de RAM)
+
+# Envío: src/
+numpy==2.4.4
+pandas==3.0.2
+pyarrow==24.0.0
+scipy==1.17.1
+scikit-learn==1.9.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+psutil==7.2.2
+
+# Análisis: notebooks/
+matplotlib==3.10.9
+seaborn==0.13.2
+optuna==5.1.0
+openpyxl==3.1.5
+ipykernel==7.2.0
+
+# TabICL en GPU (src/gpu/): no hace falta para el envío; se instala en la máquina con GPU con src/gpu/instalar.sh
+#   (tabicl==2.2.0 sobre la imagen pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime)

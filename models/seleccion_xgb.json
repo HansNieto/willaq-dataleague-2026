@@ -1,0 +1,567 @@
+{
+ "validacion": "temporal: may->jun, may-jun->jul, may-jul->ago",
+ "variables": [
+  "NROENT_DIR_CONSUMO_RCC_3M",
+  "PROM_INC_RCC_ULT60M",
+  "MTOUSO_TARJETA_RCC",
+  "DESEM_POR_ANIO",
+  "ANTIGÜEDAD_SF",
+  "SALDO_CONVENIO_PROM_RCC_ULT12M",
+  "EDAD",
+  "INGRESO",
+  "RATIOSALDO_RCC_3M",
+  "SALDO_FUERA_ENT",
+  "TARJ_INGRESO",
+  "SOW_ENT",
+  "TICKET_INGRESO",
+  "SALCAP_TOT_RCC",
+  "CONSUMO_INGRESO",
+  "NRO_MESES_ACTIVO_ENT_ULT60M",
+  "TASA_MAXIMA_ACTUAL_ENT",
+  "TASA_MIN_ENT",
+  "MESES_PENDIENTES_MAX",
+  "NROENT_USO_TARJ_RCC",
+  "SALDO_ENT_INGRESO",
+  "NROENT_TOT_RCC",
+  "SALDO_SOBRE_DESEM",
+  "AVANCE_MONTO_MAX",
+  "MONTO_DESEMBOLSADO_ENT",
+  "SALDO_POR_ENT",
+  "MESES_VIG_CREORI_MIN",
+  "PLAZO_PROM_MESES_ENT",
+  "ESTADO_CIVIL",
+  "ENT_CONSUMO_PROP",
+  "PLAZO_MESES_MIN_ORI",
+  "SALDO_CONSUMO_PROM_RCC_ULT3M",
+  "TASA_MAX_ENT",
+  "DEUDA_FUERA_PROP",
+  "TICKET_PROMEDIO_DESEM_ENT_ULTTOTAL",
+  "SALDO_STDDEV_ENT_ULT6M",
+  "TIPO_VIVIENDA",
+  "DEUDA_INGRESO",
+  "CUOTAS_RESTANTES_PROP"
+ ],
+ "categoricas": [
+  "ESTADO_CIVIL",
+  "TIPO_VIVIENDA"
+ ],
+ "k_curva": 40,
+ "quitadas_redundancia": [
+  "TARJ_POR_ENT"
+ ],
+ "auc_temporal": 0.7327797990030861,
+ "iters_por_fold": 325.0,
+ "params_base": {
+  "objective": "binary:logistic",
+  "eval_metric": "auc",
+  "tree_method": "hist",
+  "eta": 0.1,
+  "max_depth": 6,
+  "min_child_weight": 5,
+  "subsample": 0.8,
+  "colsample_bytree": 0.7,
+  "reg_lambda": 5,
+  "max_cat_to_onehot": 1,
+  "nthread": 16,
+  "seed": 42,
+  "verbosity": 0
+ },
+ "ranking": [
+  {
+   "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+   "shap": 0.21837399899959564,
+   "perm": 0.017302,
+   "null_score": 4.560628,
+   "rank": 1.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "PROM_INC_RCC_ULT60M",
+   "shap": 0.24849900603294373,
+   "perm": 0.041809,
+   "null_score": 1.767881,
+   "rank": 2.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "MTOUSO_TARJETA_RCC",
+   "shap": 0.12229499965906143,
+   "perm": 0.003728,
+   "null_score": 4.51954,
+   "rank": 4.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "DESEM_POR_ANIO",
+   "shap": 0.0980449989438057,
+   "perm": 0.006079,
+   "null_score": 1.475892,
+   "rank": 5.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "ANTIGÜEDAD_SF",
+   "shap": 0.07383900135755539,
+   "perm": 0.005291,
+   "null_score": 0.942573,
+   "rank": 9.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_CONVENIO_PROM_RCC_ULT12M",
+   "shap": 0.05498399958014488,
+   "perm": 0.003471,
+   "null_score": 1.422826,
+   "rank": 9.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "EDAD",
+   "shap": 0.07295099645853043,
+   "perm": 0.005709,
+   "null_score": 0.838798,
+   "rank": 11.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "INGRESO",
+   "shap": 0.0688909962773323,
+   "perm": 0.004711,
+   "null_score": 0.870943,
+   "rank": 11.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "RATIOSALDO_RCC_3M",
+   "shap": 0.06035999953746796,
+   "perm": 0.004284,
+   "null_score": 0.776517,
+   "rank": 13.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_FUERA_ENT",
+   "shap": 0.04922400042414665,
+   "perm": 0.003097,
+   "null_score": 0.904957,
+   "rank": 13.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "TARJ_INGRESO",
+   "shap": 0.04687200114130974,
+   "perm": 0.001524,
+   "null_score": 2.63987,
+   "rank": 13.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "TARJ_POR_ENT",
+   "shap": 0.10606399923563004,
+   "perm": 0.00253,
+   "null_score": 0.62121,
+   "rank": 14.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SOW_ENT",
+   "shap": 0.040557000786066055,
+   "perm": 0.001989,
+   "null_score": 1.554507,
+   "rank": 15.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "TICKET_INGRESO",
+   "shap": 0.04651400074362755,
+   "perm": 0.002786,
+   "null_score": 0.871089,
+   "rank": 15.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALCAP_TOT_RCC",
+   "shap": 0.04668800160288811,
+   "perm": 0.001869,
+   "null_score": 1.159235,
+   "rank": 15.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "CONSUMO_INGRESO",
+   "shap": 0.0427279993891716,
+   "perm": 0.002133,
+   "null_score": 0.991668,
+   "rank": 16.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "NRO_MESES_ACTIVO_ENT_ULT60M",
+   "shap": 0.04766999930143356,
+   "perm": 0.002695,
+   "null_score": 0.474481,
+   "rank": 18.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "TASA_MAXIMA_ACTUAL_ENT",
+   "shap": 0.036462001502513885,
+   "perm": 0.002201,
+   "null_score": 0.839948,
+   "rank": 20.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "TASA_MIN_ENT",
+   "shap": 0.04837999865412712,
+   "perm": 0.001459,
+   "null_score": 0.550514,
+   "rank": 21.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "MESES_PENDIENTES_MAX",
+   "shap": 0.028351999819278717,
+   "perm": 0.001226,
+   "null_score": 1.472878,
+   "rank": 22.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "NROENT_USO_TARJ_RCC",
+   "shap": 0.044158000499010086,
+   "perm": 0.0008,
+   "null_score": 3.375927,
+   "rank": 22.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_ENT_INGRESO",
+   "shap": 0.0367170013487339,
+   "perm": 0.001162,
+   "null_score": 1.027808,
+   "rank": 22.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "NROENT_TOT_RCC",
+   "shap": 0.04581800103187561,
+   "perm": 0.000569,
+   "null_score": 2.107072,
+   "rank": 24.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_SOBRE_DESEM",
+   "shap": 0.035996001213788986,
+   "perm": 0.001535,
+   "null_score": 0.5949,
+   "rank": 25.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "AVANCE_MONTO_MAX",
+   "shap": 0.036635998636484146,
+   "perm": 0.001779,
+   "null_score": 0.448463,
+   "rank": 25.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "MONTO_DESEMBOLSADO_ENT",
+   "shap": 0.03901199996471405,
+   "perm": 0.002025,
+   "null_score": 0.350151,
+   "rank": 25.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_POR_ENT",
+   "shap": 0.03591600060462952,
+   "perm": 0.001602,
+   "null_score": 0.352054,
+   "rank": 27.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "MESES_VIG_CREORI_MIN",
+   "shap": 0.04129000008106232,
+   "perm": 0.001155,
+   "null_score": 0.412079,
+   "rank": 28.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "PLAZO_PROM_MESES_ENT",
+   "shap": 0.024153999984264374,
+   "perm": 0.001556,
+   "null_score": 0.286656,
+   "rank": 33.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "ESTADO_CIVIL",
+   "shap": 0.026774000376462936,
+   "perm": 0.001203,
+   "null_score": 0.306565,
+   "rank": 33.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "ENT_CONSUMO_PROP",
+   "shap": 0.01755400002002716,
+   "perm": 0.001188,
+   "null_score": 0.723582,
+   "rank": 33.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "PLAZO_MESES_MIN_ORI",
+   "shap": 0.024173999205231667,
+   "perm": 0.000912,
+   "null_score": 0.699769,
+   "rank": 34.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_CONSUMO_PROM_RCC_ULT3M",
+   "shap": 0.022401999682188034,
+   "perm": 0.001312,
+   "null_score": 0.351018,
+   "rank": 34.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "TASA_MAX_ENT",
+   "shap": 0.03247600048780441,
+   "perm": 0.001112,
+   "null_score": 0.214009,
+   "rank": 35.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "DEUDA_FUERA_PROP",
+   "shap": 0.023677999153733253,
+   "perm": 0.001092,
+   "null_score": 0.36973,
+   "rank": 35.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "TICKET_PROMEDIO_DESEM_ENT_ULTTOTAL",
+   "shap": 0.027197999879717827,
+   "perm": 0.001419,
+   "null_score": 0.025644,
+   "rank": 35.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_STDDEV_ENT_ULT6M",
+   "shap": 0.026510000228881836,
+   "perm": 0.001067,
+   "null_score": 0.285219,
+   "rank": 36.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "TIPO_VIVIENDA",
+   "shap": 0.021443000063300133,
+   "perm": 0.000902,
+   "null_score": 0.555953,
+   "rank": 37.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "DEUDA_INGRESO",
+   "shap": 0.026556000113487244,
+   "perm": 0.00103,
+   "null_score": 0.275539,
+   "rank": 37.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "CUOTAS_RESTANTES_PROP",
+   "shap": 0.024366000667214394,
+   "perm": 0.001321,
+   "null_score": 0.005357,
+   "rank": 38.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "PEOR_ATRASO_RCC",
+   "shap": 0.013581999577581882,
+   "perm": 0.000478,
+   "null_score": 1.208798,
+   "rank": 40.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "ANTIGUEDAD_PRIMER_DESEM_ENT",
+   "shap": 0.025263000279664993,
+   "perm": 0.001009,
+   "null_score": 0.056077,
+   "rank": 41.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+   "shap": 0.015258999541401863,
+   "perm": 0.000154,
+   "null_score": 0.947559,
+   "rank": 42.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "NRO_CREDITOS_ACTUAL_ENT",
+   "shap": 0.005967999808490276,
+   "perm": 5.8e-05,
+   "null_score": 1.303605,
+   "rank": 43.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_COEF_VAR_ENT_ULT12M",
+   "shap": 0.02092600055038929,
+   "perm": 0.000927,
+   "null_score": 0.02173,
+   "rank": 45.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_COEF_VAR_ENT_ULTTOTAL",
+   "shap": 0.022299999371170998,
+   "perm": 0.000983,
+   "null_score": -0.08483,
+   "rank": 46.333333,
+   "es_ruido": true
+  },
+  {
+   "variable": "GENERO",
+   "shap": 0.013175999745726585,
+   "perm": 0.000382,
+   "null_score": 0.539022,
+   "rank": 47.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_COEF_VAR_ENT_ULT6M",
+   "shap": 0.020671000704169273,
+   "perm": 0.000306,
+   "null_score": 0.264247,
+   "rank": 47.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "NIVEL_EDUCATIVO",
+   "shap": 0.016145000234246254,
+   "perm": 0.001033,
+   "null_score": -0.0109,
+   "rank": 47.666667,
+   "es_ruido": true
+  },
+  {
+   "variable": "SALDO_CMAC_ENTRE_SALDOTOT_3M",
+   "shap": 0.016287999227643013,
+   "perm": 0.000749,
+   "null_score": 0.188658,
+   "rank": 48.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "NRO_CUO_PAG_MIN",
+   "shap": 0.010901999659836292,
+   "perm": 0.000426,
+   "null_score": 0.363492,
+   "rank": 48.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_STDDEV_ENT_ULT12M",
+   "shap": 0.016235999763011932,
+   "perm": 0.000809,
+   "null_score": 0.063972,
+   "rank": 48.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "STD6_12",
+   "shap": 0.01734600029885769,
+   "perm": 0.000995,
+   "null_score": -0.085956,
+   "rank": 49.0,
+   "es_ruido": true
+  },
+  {
+   "variable": "SALDO_STDDEV_ENT_ULT24M",
+   "shap": 0.019179999828338623,
+   "perm": 0.000592,
+   "null_score": -0.011225,
+   "rank": 49.333333,
+   "es_ruido": true
+  },
+  {
+   "variable": "SALDO_VIGENTE",
+   "shap": 0.016334999352693558,
+   "perm": 0.000567,
+   "null_score": 0.085721,
+   "rank": 50.0,
+   "es_ruido": false
+  },
+  {
+   "variable": "AVANCE_CUO_TOT",
+   "shap": 0.014275000430643559,
+   "perm": 0.000582,
+   "null_score": 0.202486,
+   "rank": 50.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "SALDO_COEF_VAR_ENT_ULT24M",
+   "shap": 0.01868000067770481,
+   "perm": 0.000837,
+   "null_score": -0.195984,
+   "rank": 50.333333,
+   "es_ruido": true
+  },
+  {
+   "variable": "SALDO_STDDEV_ENT_ULT60M",
+   "shap": 0.019043000414967537,
+   "perm": 0.000591,
+   "null_score": -0.078159,
+   "rank": 50.666667,
+   "es_ruido": true
+  },
+  {
+   "variable": "SALDO_CMAC_ENTRE_SALDOTOT",
+   "shap": 0.00761000020429492,
+   "perm": 0.000305,
+   "null_score": 0.205785,
+   "rank": 53.666667,
+   "es_ruido": false
+  },
+  {
+   "variable": "CALIF_ORD",
+   "shap": 0.0004780000017490238,
+   "perm": 2.4e-05,
+   "null_score": 0.336644,
+   "rank": 54.333333,
+   "es_ruido": false
+  },
+  {
+   "variable": "PEOR_CALIFICACION_RCC_ULT12M",
+   "shap": 0.003309000050649047,
+   "perm": 2.6e-05,
+   "null_score": -0.044726,
+   "rank": 59.666667,
+   "es_ruido": true
+  },
+  {
+   "variable": "NRO_PRODUCTOS_ENT_ULTTOTAL",
+   "shap": 0.0038139999378472567,
+   "perm": 6e-05,
+   "null_score": -0.53029,
+   "rank": 60.333333,
+   "es_ruido": true
+  }
+ ]
+}
