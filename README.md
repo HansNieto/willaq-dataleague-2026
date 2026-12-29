@@ -1,6 +1,17 @@
-# Willaq · TwoData · Data League 2026, Reto 1
+# Willaq: a quién llamar primero
 
-Modelo de propensión a desembolso de crédito de consumo para septiembre y **Willaq**, el MVP que le dice al ejecutivo comercial a quién llamar primero.
+**Uno de los 3 equipos ganadores entre 67, [Data League 2026](https://www.linkedin.com/posts/data-league-hackathon_data-league-no-naci%C3%B3-como-una-competencia-activity-7539011529216729088-vLUD).** Equipo TwoData, Reto 1. Un modelo estima quién sacará un crédito el mes siguiente. Willaq, la web, convierte esa estimación en una lista de llamadas para el ejecutivo del banco.
+
+| A quién se llama | De cada 100, sacan un crédito |
+|---|---:|
+| Al azar | 19 |
+| **Al primer 10% de la lista** | **49** |
+
+- Se midió en agosto, con un modelo entrenado solo con mayo, junio y julio.
+- En la tabla privada de Kaggle quedó 2.º de 19, con un AUC de 0.734. El premio se decidió después, en una final con jurado.
+- [Prueba Willaq](https://www.hansnieto.com/willaq/) con clientes inventados.
+
+Lo que sigue es para quien quiera rehacer el resultado.
 
 ## Envío que reproduce este repositorio
 
